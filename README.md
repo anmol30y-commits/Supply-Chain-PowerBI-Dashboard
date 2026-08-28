@@ -30,13 +30,13 @@ Data-driven key insights, business risks, and actionable recommendations based o
 ## Dashboard Preview
 
 ### Page 1 — Supply Chain Performance
-![Supply Chain Dashboard](assets/Supply_Chain_Performance_Dashboard.png)
+![Supply Chain Dashboard](Supply_Chain_Performance_Dashboard.png)
 
 ### Page 2 — Category & Geographic Analysis
-![Category Analysis](assets/Category_and_Geographic_Analysis.png)
+![Category Analysis](Category_and_Geographic_Analysis.png)
 
 ### Page 3 — Recommendations
-![Recommendations](assets/Recommendations_and_Business_Insights.png)
+![Recommendations](Recommendations_and_Business_Insights.png)
 
 --- 
 
